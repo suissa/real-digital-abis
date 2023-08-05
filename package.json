@@ -15,8 +15,10 @@
   "module": "./dist/index.module.js",
   "unpkg": "./dist/index.umd.js",
   "scripts": {
+    "prepublish": "build",
     "build": "microbundle",
-    "dev": "microbundle watch"
+    "dev": "microbundle watch",
+    "preinstall": "node preinstall.js"
   },
   "keywords": [
     "real digital",
